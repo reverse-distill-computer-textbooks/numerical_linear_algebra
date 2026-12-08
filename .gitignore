@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/target/
+/qr-lab
+/cg-lab
+.venv/

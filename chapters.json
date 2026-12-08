@@ -1,0 +1,222 @@
+[
+  {
+    "file": "chapters/reading-plan.md",
+    "title": "Reading plan",
+    "part": "Start here"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Matrix-Vector Multiplication",
+    "part": "I · Fundamentals"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Orthogonal Vectors and Matrices",
+    "part": "I · Fundamentals"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Norms",
+    "part": "I · Fundamentals"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · The Singular Value Decomposition",
+    "part": "I · Fundamentals"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · More on the SVD",
+    "part": "I · Fundamentals"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Projectors",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · QR Factorization",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Gram–Schmidt Orthogonalization",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · MATLAB",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · Householder Triangularization",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · Least Squares Problems",
+    "part": "II · QR Factorization and Least Squares"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Conditioning and Condition Numbers",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Floating Point Arithmetic",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · Stability",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · More on Stability",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · Stability of Householder Triangularization",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17 · Stability of Back Substitution",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18 · Conditioning of Least Squares Problems",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19 · Stability of Least Squares Algorithms",
+    "part": "III · Conditioning and Stability"
+  },
+  {
+    "file": "chapters/20.md",
+    "title": "20 · Gaussian Elimination",
+    "part": "IV · Systems of Equations"
+  },
+  {
+    "file": "chapters/21.md",
+    "title": "21 · Pivoting",
+    "part": "IV · Systems of Equations"
+  },
+  {
+    "file": "chapters/22.md",
+    "title": "22 · Stability of Gaussian Elimination",
+    "part": "IV · Systems of Equations"
+  },
+  {
+    "file": "chapters/23.md",
+    "title": "23 · Cholesky Factorization",
+    "part": "IV · Systems of Equations"
+  },
+  {
+    "file": "chapters/24.md",
+    "title": "24 · Eigenvalue Problems",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/25.md",
+    "title": "25 · Overview of Eigenvalue Algorithms",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/26.md",
+    "title": "26 · Reduction to Hessenberg or Tridiagonal Form",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/27.md",
+    "title": "27 · Rayleigh Quotient, Inverse Iteration",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/28.md",
+    "title": "28 · QR Algorithm without Shifts",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/29.md",
+    "title": "29 · QR Algorithm with Shifts",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/30.md",
+    "title": "30 · Other Eigenvalue Algorithms",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/31.md",
+    "title": "31 · Computing the SVD",
+    "part": "V · Eigenvalues"
+  },
+  {
+    "file": "chapters/32.md",
+    "title": "32 · Overview of Iterative Methods",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/33.md",
+    "title": "33 · The Arnoldi Iteration",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/34.md",
+    "title": "34 · How Arnoldi Locates Eigenvalues",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/35.md",
+    "title": "35 · GMRES",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/36.md",
+    "title": "36 · The Lanczos Iteration",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/37.md",
+    "title": "37 · From Lanczos to Gauss Quadrature",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/38.md",
+    "title": "38 · Conjugate Gradients",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/39.md",
+    "title": "39 · Biorthogonalization Methods",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/40.md",
+    "title": "40 · Preconditioning",
+    "part": "VI · Iterative Methods"
+  },
+  {
+    "file": "chapters/appendix.md",
+    "title": "Appendix · The Definition of Numerical Analysis",
+    "part": "Appendix"
+  },
+  {
+    "file": "chapters/qr-lab.md",
+    "title": "Lab · When a small QR residual misleads",
+    "part": "Experiments"
+  },
+  {
+    "file": "chapters/cg-lab.md",
+    "title": "Lab · Check the original residual after preconditioning",
+    "part": "Experiments"
+  }
+]
